@@ -6,7 +6,7 @@ excerpt: "Research by Sarah Baum on health care decision making, syphilis screen
 author_profile: true
 ---
 ## Job market paper
-<strong>Selection and surveillance: Linking changes in safety net access and STI case detection </strong>
+<strong>Unintended spillovers of anti-abortion policies: Evidence from sexually transmitted infections </strong>
 
 <a href="/files/SBaum_JMP_TitleX_Surveillance.pdf">Paper</a>
 
